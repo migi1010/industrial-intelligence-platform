@@ -1,7 +1,7 @@
 from pathlib import Path
 
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]
 DASHBOARD = ROOT / "frontend" / "src" / "components" / "Dashboard.tsx"
 THEME_RESEARCH = ROOT / "frontend" / "src" / "components" / "ThemeResearchPage.tsx"
 STOCK_API = ROOT / "frontend" / "src" / "services" / "stockApi.ts"

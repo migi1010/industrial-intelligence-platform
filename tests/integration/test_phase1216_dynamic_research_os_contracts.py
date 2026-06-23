@@ -3,7 +3,7 @@ from __future__ import annotations
 from pathlib import Path
 
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]
 FRONTEND = ROOT / "frontend" / "src"
 THEME_RESEARCH = FRONTEND / "components" / "ThemeResearchPage.tsx"
 SCOUT_PAGE = FRONTEND / "components" / "ThemeScoutPage.tsx"

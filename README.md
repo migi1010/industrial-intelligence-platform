@@ -147,7 +147,7 @@ Key architecture principles:
 
 Latest local validation:
 
-- Backend pytest: 442 passed
+- Backend `python -m pytest tests`: 442 passed
 - Frontend `npm test`: passed
 - Frontend `npx tsc --noEmit`: passed
 - Frontend `npm run build`: passed
